@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مساعد المهندس الكهربائي - Electrical Engineer Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ مساعد المهندس الكهربائي ⚡</h1>
+            <p class="subtitle">Arabic Electrical Engineer Chatbot - Powered by Google Gemini</p>
+        </header>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-icon">🤖</div>
+                    <div class="message-content">
+                        <strong>المهندس:</strong>
+                        <p>مرحباً! أنا مساعدك في الهندسة الكهربائية. كيف يمكنني مساعدتك اليوم؟</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="userInput" placeholder="اكتب سؤالك هنا..." autocomplete="off">
+                <button id="sendBtn" onclick="sendMessage()">
+                    <span>إرسال</span>
+                    <span class="arrow">➤</span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="api-key-section">
+            <details>
+                <summary>⚙️ إعدادات API Key</summary>
+                <div class="api-key-input">
+                    <label for="apiKey">Google Gemini API Key:</label>
+                    <input type="password" id="apiKey" placeholder="أدخل مفتاح API الخاص بك">
+                    <button onclick="saveApiKey()">حفظ</button>
+                    <p class="hint">احصل على مفتاح API مجاني من <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a></p>
+                </div>
+            </details>
+        </div>
+        
+        <footer>
+            <p>تم التطوير بواسطة Massad | جميع الحقوق محفوظة © 2026</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
